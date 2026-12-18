@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Camila Miranda | Social Media Marketing</title>
 <meta name="description" content="Camila Miranda, bilingual marketing graduate in Baytown, Texas. Social media, content calendars and campus outreach.">
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css"><style>@media(max-width:420px){nav{font-size:13px;gap:10px}.mark{font-size:25px}.mark span{font-size:16px}}</style></head>
 <body>
 <header><a href="#" class="mark" aria-label="Camila Miranda">CM<span>✳</span></a>
-<nav><a href="#work" data-es="Trabajo">Work</a><a href="#about" data-es="Perfil">About</a><a href="#contact" data-es="Contacto">Contact</a><button id="lang" aria-label="Español">ES</button></nav></header>
+<nav><a href="#work" data-es="Trabajo">Work</a><a href="about.html" data-es="Sobre mí">About me</a><a href="#contact" data-es="Contacto">Contact</a><button id="lang" aria-label="Español">ES</button></nav></header>
 <main>
 <section class="hero"><div>
 <small data-es="Mercadotecnia en redes sociales">Social media marketing</small>
@@ -24,10 +24,10 @@
 <p class="intro" data-es="Tres proyectos en la Universidad de Houston–Clear Lake y una iniciativa de comunicación con pacientes en ENT and Allergy Associates.">Three projects from my marketing internship at the University of Houston–Clear Lake and a patient education initiative at ENT and Allergy Associates.</p>
 <div id="cases"></div>
 </section>
-<section id="about"><small data-es="02 / Perfil">02 / About</small>
-<h2 data-es="Mi trayectoria">My background</h2>
-<div class="split"><p data-es="Me gradué en Mercadotecnia en UHCL en 2025. En Enterprise, ayudé al equipo de ventas a promocionar vehículos de categoría superior y servicios adicionales de alquiler. En ENT and Allergy Associates, visito consultorios médicos para distribuir material informativo y ayudar a atraer a nuevos pacientes. Hablo inglés y español con fluidez.">I earned my B.S. in Marketing at UHCL in 2025. At Enterprise, I helped the sales team promote vehicle upgrades and rental add-ons. At ENT and Allergy Associates, I visit medical offices to share information about our practice and help attract new patients. I’m fluent in English and Spanish.</p>
-<div class="tools"><b data-es="Diseño y video">Design & video</b>Canva · CapCut<b data-es="Redes sociales">Social platforms</b>Instagram · Facebook · TikTok · LinkedIn<b data-es="IA generativa">Generative AI</b>ChatGPT · Claude · Google Gemini<b data-es="Planificación y productividad">Planning & productivity</b>Later · Excel · PowerPoint · Word</div></div></section>
 </main>
-<footer id="contact"><small data-es="03 / Contacto">03 / Contact</small><h2 data-es="Hablemos.">Let’s talk.</h2><a href="mailto:Camilamiranda080@gmail.com">Camilamiranda080@gmail.com ↗</a></footer>
-<script src="campaigns.js"></script><script src="main.js"></script></body></html>
+<footer id="contact"><small data-es="02 / Contacto">02 / Contact</small><h2 data-es="Hablemos.">Let’s talk.</h2><a href="mailto:Camilamiranda080@gmail.com">Camilamiranda080@gmail.com ↗</a></footer>
+<script src="campaigns.js"></script><script src="main.js"></script><script type="text/javascript">
+
+document.querySelector('#lang').addEventListener('click',()=>document.querySelector('nav a:nth-child(2)').href=document.documentElement.lang==='es'?'about.html?es':'about.html');
+if(location.search==='?es')document.querySelector('#lang').click();
+</script></body></html>

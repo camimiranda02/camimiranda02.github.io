@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Camila Miranda</title>
+<meta name="description" content="Camila Miranda, bilingual marketing graduate in Baytown, Texas. Social media, content calendars and campus outreach.">
+<link rel="stylesheet" href="style.css"><style>@media(max-width:420px){nav{font-size:13px;gap:10px}.mark{font-size:25px}.mark span{font-size:16px}}</style></head>
+<body>
+<header><a href="index.html" class="mark" aria-label="Camila Miranda">CM<span>✳</span></a>
+<nav><a href="index.html#work" data-es="Trabajo">Work</a><a href="#about" aria-current="page" data-es="Sobre mí">About me</a><a href="#contact" data-es="Contacto">Contact</a><button id="lang" aria-label="Español">ES</button></nav></header>
+<main><section id="about">
+<small data-es="Sobre mí / Baytown, Texas">About me / Baytown, Texas</small>
+<h2 data-es="Hola, soy Camila.">Hi, I’m Camila.</h2>
+<div class="split"><div>
+<p data-es="Me gusta empezar con una pregunta sencilla. ¿Qué necesita saber alguien para dar el siguiente paso? Para quien participa por primera vez en un voluntariado, puede ser qué tareas le esperan. En una clínica, puede ser cómo completar un formulario nuevo.">I like to start with a simple question. What does someone need to know to take the next step? For a student volunteering for the first time, it might be what they’ll do on site. For a patient, it might be how to fill out a new form.</p><br>
+<p data-es="Me gradué en Mercadotecnia de la Universidad de Houston–Clear Lake en 2025. Durante mis prácticas, diseñé y programé publicaciones para estudiantes. Para The Big Event, consulté a organizaciones locales para que los estudiantes pudieran elegir un proyecto conociendo las tareas de antemano.">I earned my B.S. in Marketing at the University of Houston–Clear Lake in 2025. During my internship, I designed and scheduled social posts for students. For The Big Event, I checked project details with local organizations so students could choose a volunteer opportunity knowing what the work involved.</p><br>
+<p data-es="En Enterprise, colaboré con el equipo de ventas en la promoción de servicios adicionales de alquiler. Hoy, en ENT and Allergy Associates, visito consultorios y ayudo a los pacientes a entender los cambios en la clínica.">At Enterprise, I worked with the sales team to promote rental upgrades and add-ons. Today at ENT and Allergy Associates, I visit medical offices and help patients understand changes at the clinic.</p>
+</div>
+<div><h3 data-es="Lo que busco">What I’m looking for</h3>
+<p data-es="Hablo inglés y español con fluidez. Me interesan puestos en redes sociales, promoción de eventos y comunicación con la comunidad en el área de Houston.">I’m fluent in English and Spanish and interested in Houston-area roles in social media, event marketing and community outreach.</p><br>
+<div class="tools"><b data-es="Diseño y video">Design & video</b>Canva · CapCut<b data-es="Redes sociales">Social platforms</b>Instagram · Facebook · TikTok · LinkedIn<b data-es="IA generativa">Generative AI</b>ChatGPT · Claude · Google Gemini<b data-es="Planificación y productividad">Planning & productivity</b>Later · Excel · PowerPoint · Word</div></div></div>
+<div class="actions"><a class="cta" href="index.html#work" data-es="Ver proyectos ↓">Explore my work →</a><a href="Camila-Miranda.pdf" download data-es="Currículum (EN) ↗">Résumé PDF ↗</a></div>
+</section>
+</main>
+<footer id="contact"><small data-es="01 / Contacto">01 / Contact</small><h2 data-es="Hablemos.">Let’s talk.</h2><a href="mailto:Camilamiranda080@gmail.com">Camilamiranda080@gmail.com ↗</a></footer>
+
+<script>
+const btn=document.getElementById('lang');
+const labels=document.querySelectorAll('[data-es]');
+labels.forEach(el=>el.dataset.en=el.textContent);
+btn.onclick=()=>{
+ const es=document.documentElement.lang==='en';
+ document.documentElement.lang=es?'es':'en';
+ btn.textContent=es?'EN':'ES';
+ btn.setAttribute('aria-label',es?'English':'Español');
+ labels.forEach(el=>el.textContent=es?el.dataset.es:el.dataset.en);
+ document.querySelectorAll('a[href^="index.html"]').forEach(a=>a.href='index.html'+(es?'?es':'')+a.hash);
+};
+if(location.search==='?es')btn.click();
+</script></body></html>
